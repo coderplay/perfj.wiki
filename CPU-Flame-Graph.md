@@ -18,7 +18,7 @@ Profile CPU usage by `PerfJ`
 
     bin/perfj record -F 99 -g -p `pgrep -f DbBenchmark`
 
-You will see a file named `perf.data` in the current working directory. Move it into `FlameGrpah` directory.Follow below steps
+After a while use Ctrl+C to terminate the profiling. You will see a file named `perf.data` in the current working directory. Move it into `FlameGrpah` directory.Follow below steps
 
     sudo mv perf.data ../FlameGraph
     cd ../FlameGraph
