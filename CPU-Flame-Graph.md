@@ -7,7 +7,7 @@ Download Brendan Gregg's FlameGraph tool
 
 Download the example jar file
 
-    http://blog.minzhou.info/PerfJ/leveldb-benchmark.jar
+    wget http://blog.minzhou.info/PerfJ/leveldb-benchmark.jar
 
 
 Run java problem with frame pointer perserved
