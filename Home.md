@@ -24,5 +24,18 @@ and run below in the future building
 
 ## Installation
 
+Before install `PerfJ`, you should install Linux perf first
+
+for centos/redhat/fedora linux system
+
+    yum install perf.x86_64
+
+for ubuntu linux system
+
+    apt-get install linux-tools-common linux-tools-generic linux-tools-`uname -r`
+
+then download `perfj` from the [perf-$version.tgz] (https://github.com/facebook/rocksdb/releases),  untar it
+
+    tar zxvf perf-*.tgz
 
 ## Examples
