@@ -9,7 +9,7 @@ Run java program with frame pointer preserved
 
 Profile io request by `PerfJ` 
 
-    bin/perfj record -e block:block_rq_issue-F 99 -g -p `pgrep -f DbBenchmark`
+    bin/perfj record -e block:block_rq_issue -F 99 -g -p `pgrep -f DbBenchmark`
 
 After a while use Ctrl+C to terminate the profiling. You will see a file named `perf.data` in the current working directory. 
  
