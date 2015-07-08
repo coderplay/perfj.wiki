@@ -1,7 +1,7 @@
 `PerfJ` is only work on new versions of JDK with frame pointer preserved. 
 
 
-Download the [ContextSwitchTest](https://github.com/coderplay/perfj/blob/master/examples/ContextSwitchTest.java) to you local machine 
+Copy or download the [ContextSwitchTest] (https://github.com/coderplay/perfj/blob/master/examples/ContextSwitchTest.java) to you local machine 
 
     wget https://raw.githubusercontent.com/coderplay/perfj/master/examples/ContextSwitchTest.java
 
