@@ -34,7 +34,7 @@ for ubuntu linux system
 
     apt-get install linux-tools-common linux-tools-generic linux-tools-`uname -r`
 
-then download `perfj` from the [perf-$version.tgz] (https://github.com/facebook/rocksdb/releases),  untar it
+then download `perfj-*.tgz` from the [release page] (https://github.com/coderplay/perfj/releases),  untar it
 
     tar zxvf perf-*.tgz
 
