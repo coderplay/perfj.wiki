@@ -10,7 +10,7 @@ Download the example jar file
     wget http://blog.minzhou.info/perfj/leveldb-benchmark.jar
 
 
-Run java problem with frame pointer perserved
+Run java program with frame pointer preserved
 
     java -cp leveldb-benchmark.jar  -XX:+PreserveFramePointer org.iq80.leveldb.benchmark.DbBenchmark  –benchmarks=fillrandom  –num=100000000
 
