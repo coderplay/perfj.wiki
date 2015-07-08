@@ -11,7 +11,7 @@ Compile it
 
 Run it with PreserveFramePointer enabled
 
-    java -XX:+PreserveFramePointer L1CacheMiss
+    java -Xmx2g -XX:+PreserveFramePointer L1CacheMiss
 
 After that, run perfj
 
